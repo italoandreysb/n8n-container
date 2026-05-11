@@ -1,4 +1,4 @@
-# n8n with PostgreSQL — Docker Compose
+# N8N with PostgreSQL — Docker Compose
 
 A Docker Compose setup to run [n8n](https://n8n.io) (fair-code workflow automation) with PostgreSQL as the database backend.
 
