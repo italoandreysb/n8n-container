@@ -1,4 +1,4 @@
-# n8n com PostgreSQL — Docker Compose
+# N8N com PostgreSQL — Docker Compose
 
 Um setup com Docker Compose para executar o [n8n](https://n8n.io) (automação de fluxos de trabalho) utilizando PostgreSQL como banco de dados.
 
